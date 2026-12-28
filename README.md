@@ -1,12 +1,11 @@
 # Rajapaksha Hardware
 
-## Rajapaksha Hardware
-
-A hardware management system for Rajapaksha, designed to streamline inventory, sales, and customer management processes.
+A hardware management system for Rajapaksha Hardware, designed to streamline inventory, sales, and customer management processes.
 
 ---
 
-> 📝 **Project Overview:** > This project was developed as a practical session demonstration for the students of the **Higher National Diploma in Information Technology (HNDIT)** at the **Advanced Technological Institute (ATI) - Gampaha**.
+> 📝 **Project Overview:**  
+> This project was developed as a practical session demonstration for the students of the **Higher National Diploma in Information Technology (HNDIT)** at the **Advanced Technological Institute (ATI) - Gampaha**. The practical sessions and live demonstrations were conducted by **Sahan Kaushalya**.
 
 ---
 
@@ -20,6 +19,12 @@ A hardware management system for Rajapaksha, designed to streamline inventory, s
 - Low stock alerts and notifications
 - Barcode scanning support
 - Export reports to CSV or PDF
+
+## Session Details
+
+- **Instructor / Lead Demonstrator:** [Sahan Kaushalya](https://github.com/Sahan-Kaushalya)
+- **Target Audience:** HNDIT Students, ATI - Gampaha
+- **Purpose:** Hands-on practical demonstration covering Java Swing and MySQL database integration.
 
 ## Getting Started
 
@@ -48,17 +53,17 @@ Contributions are welcome! Please fork the repository and submit a pull request.
         <br />
         <sub><b>Sahan Kaushalya</b></sub>
       </a>
-      <br />Developer
+      <br /><sub>Developer & Session Instructor</sub>
     </td>
-     <td align="center">
+    <td align="center">
       <a href="https://github.com/Yohan3128">
         <img src="https://avatars.githubusercontent.com/Yohan3128" width="100px;" alt="Yohan Silva"/>
         <br />
         <sub><b>Yohan Silva</b></sub>
       </a>
-      <br />Developer
+      <br /><sub>Developer</sub>
     </td>
-    </tr>
+  </tr>
 </table>
 
 ## License
