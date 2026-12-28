@@ -22,9 +22,21 @@ A hardware management system for Rajapaksha Hardware, designed to streamline inv
 
 ## Session Details
 
-- **Instructor / Lead Demonstrator:** [Sahan Kaushalya](https://github.com/Sahan-Kaushalya)
 - **Target Audience:** HNDIT Students, ATI - Gampaha
 - **Purpose:** Hands-on practical demonstration covering Java Swing and MySQL database integration.
+- **Instructor / Lead Demonstrator:**
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Sahan-Kaushalya">
+        <img src="https://avatars.githubusercontent.com/Sahan-Kaushalya" width="100px;" alt="Sahan Kaushalya" />
+        <br />
+        <sub><b>Sahan Kaushalya</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ## Getting Started
 
